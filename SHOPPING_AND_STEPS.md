@@ -6,6 +6,24 @@ Your bot: 3 pistons smacking a SayoDevice O3C/O3C++ in a wooden box, run by an E
 
 ## PART 1 — SHOPPING LIST
 
+## Buy links (tap to open the shop page — prices move, check on the page)
+- SayoDevice O3C (Newegg): https://www.newegg.com/btxetuel-sayodevice-o3c-magnetic/p/32N-04U2-00G94?item=9SIC7S4M2F1322&utm_source=facebook&utm_medium=organic+shopping&utm_campaign=snc-facebook-api-dpa-_-gaming%20keyboard-_-generic%20brand-_-9SIC7S4M2F1322&source=region&negg_topt=1
+- ESP32 boards (Amazon search): https://www.amazon.com/esp32/s?k=esp32
+- JF-0530B pistons (eBay listing): https://picclick.com/DC-12V-03A-Solenoid-Electromagnet-Push-Pull-Type-157658459721.html
+- IRLZ44N MOSFETs 10-pack (Amazon listing): https://pricehistory.app/p/irlz44n-irlz44-mosfet-transistors-47a-55v-irlz44npbf-0Lhfqumb
+- 12V 3A power supply (Facmogu, Amazon): https://www.amazon.com/dp/B073WSWT34/ref=cm_sw_r_fa_ud_ct_KAG96XRV01TTD81YCT2S
+- OLED screen SSD1306 (DIYmall, Amazon): https://www.amazon.com/dp/B00O2LLT30/ref=pfb_NUL_1_2_1452960779169uj
+- ELEGOO kit — resistors, 1N4007 diodes, push buttons, breadboard, jumper wires all in one: https://www.amazon.com/dp/B09YRJQRFF
+- 1000uF capacitors (Panasonic, Amazon): https://www.amazon.com/dp/B073YQB9X2
+- Conductive stylus tips (Amazon): https://www.amazon.com/dp/B0BVW21L4G
+- Copper tape (Amazon): https://www.amazon.com/dp/B085VXS4PT/ref=exports_top_sellers_mobile_cart_rec_m_sccl_1
+- Baltic birch plywood 12mm sheets (Woodpeckers, Amazon): https://www.amazon.com/dp/B0CQKHLFL9/ref=cm_sw_r_cso_cp_apin_dp_YSZNX13TVXZTNABVS3X6
+- Wood cut to size for you (MakerStock custom cuts): https://makerstock.com/collections/custom-cuts/products/1-2-baltic-birch-plywood-custom-cuts-1
+- Mini slide/toggle switch (Amazon): https://www.amazon.com/dp/B0FNRDWD4B/ref=sr_1_11
+- Rubber feet (Amazon): https://www.amazon.com/dp/B085DMB1XV/ref=cm_sw_r_cso_cp_apin_dp_F9JWFMQYSGRE3X9KQ16R
+- Felt pads (Amazon): https://www.amazon.com/dp/B09KL6N4QK/ref=cm_sw_r_cso_cp_apin_dp_S6APJ91R4HE9YKYMYWSN_1
+
+
 ### A. The stuff that does the work
 | # | Buy | Qty | What to search for | Rough price | Notes |
 |---|---|---|---|---|---|
