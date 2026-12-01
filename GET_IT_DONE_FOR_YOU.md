@@ -52,3 +52,8 @@ Or email it to support@makerstock.com / sales@makerstock.com and ask for a quote
 ## What YOU still do (it's easy, no tools)
 - Glue/screw the wood pieces together when they arrive (Stage 2 in the doc — felt pads, pocket strips around the Sayo)
 - Plug everything in, upload the code, run the tests (Stages 5–9 in the doc)
+
+## Links
+- Wood cut to size for you — MakerStock custom cuts: https://makerstock.com/collections/custom-cuts/products/1-2-baltic-birch-plywood-custom-cuts-1
+- Hire someone by the hour — Taskrabbit (look for "Electrical help"): https://www.taskrabbit.com
+- Find a makerspace near you — directory (USA): https://venturefounders.com/maker-and-hacker-spaces-directory-usa/
