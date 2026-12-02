@@ -1,0 +1,29 @@
+name: Build Geode Mod
+
+on:
+  push:
+    branches:
+      - '**'
+    paths:
+      - 'geode_mod/**'
+      - '.github/workflows/build-geode.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the mod
+        uses: geode-sdk/build-geode-mod@v1
+        id: build
+        with:
+          path: geode_mod
+          target: Win64
+
+      - name: Upload .geode file
+        uses: actions/upload-artifact@v4
+        with:
+          name: GD IRL Bot Link (.geode)
+          path: ${{ steps.build.outputs.build-output }}
